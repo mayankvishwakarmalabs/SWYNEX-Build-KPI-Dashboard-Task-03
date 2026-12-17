@@ -1,6 +1,6 @@
 # 📊 Retail Profitability: Management KPI Dashboard
 
-**Data Analyst Internship · Curriculum V2 · Task 03**
+**Data Analyst Internship Task 03**
 
 
 ## 🎯 Headline results (Region = All, Month = All)
