@@ -75,3 +75,5 @@ Region and category text is trimmed and proper-cased first. No values are impute
 ## 🔁 Reproduce
 
 Paste the supplied CSV values into `Raw_Data` rows 2–526, keeping the column order. Then check that the **Reconciliation** sheet shows PASS.
+
+![pizzahut logo](https://github.com/mayankvishwakarmalabs/SWYNEX-Build-KPI-Dashboard-Task-02-/blob/main/Screenshot%202026-12-17%20112858.png)
