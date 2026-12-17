@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: Region=All, Month=All","Net sales 699,180.00; 483 orders","Net sales 699,180.00; 483 orders",PASS,"Dashboard A6, B8; Reconciliation row 5"
+T02,Empty selection: Month=2026-12 (no rows),"0 orders, net sales 0, margin n/a, no-data message","0 orders, net sales 0, margin n/a, message: No data for this selection",PASS,Recalculated with E3=2026-12
+T03,"Constraint violation: duplicate, invalid date or blank price rows",42 of 525 rows excluded,42 of 525 rows excluded,PASS,Clean_Data column I; Reconciliation exclusion counts
+T04,"Filtered subset: North, 2026-01 (separate pandas calculation)","20 orders; net 20,150.00; GP 7,512.47","20 orders; net 20,150.00; GP 7,512.47",PASS,Recalculated with B3=North
